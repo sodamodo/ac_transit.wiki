@@ -1,3 +1,4 @@
+```sql
 DROP TABLE IF EXISTS combinedpredictions;
 
 CREATE TABLE combinedpredictions AS (
@@ -39,3 +40,4 @@ SET actual_tta = (actual_arrival_time - vehicle_timestamp);
 UPDATE master
 SET predicted_tta = (predicted_departure - vehicle_timestamp)
 
+```
